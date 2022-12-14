@@ -1913,7 +1913,6 @@ config RUST
 	depends on RANDSTRUCT_NONE
 	depends on !MODVERSIONS
 	depends on !GCC_PLUGIN_RANDSTRUCT
-	depends on !DEBUG_INFO_BTF
 	select CONSTRUCTORS
 	help
 	  Enables Rust support in the kernel.
