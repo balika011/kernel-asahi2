@@ -482,6 +482,8 @@ Summary: The Linux kernel
 # CentOS Hyperscale builds perf separately
 %define with_perf 0
 %define with_libperf 0
+# Enable 16k flavor for Hyperscale Asahi
+%define with_arm64_16k 1
 %endif
 
 %if %{zipmodules}
