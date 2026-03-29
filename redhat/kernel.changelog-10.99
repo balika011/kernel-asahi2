@@ -1,3 +1,7 @@
+* Sun Mar 29 2026 Neal Gompa <neal@gompa.dev> [6.19.10-401.asahi]
+- redhat: spec: Disable dtbloader flavor for <F43 (Neal Gompa)
+Resolves: 
+
 * Sun Mar 29 2026 Neal Gompa <neal@gompa.dev> [6.19.10-400.asahi]
 - redhat/configs: aarch64: Enable Apple Power Management Processor drivers (Neal Gompa)
 - redhat/configs: aarch64: Enable macsmc drivers on Fedora (Neal Gompa)
